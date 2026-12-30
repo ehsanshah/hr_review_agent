@@ -56,7 +56,7 @@ sequenceDiagram
         S-->>A: Save result
     else User declines
         U->>A: n
-        A->>A: Reject action; do not write
+        A->>A: Reject action without writing
     end
     A->>L: Actual tool outcome
     L-->>A: Closing response
